@@ -1,0 +1,47 @@
+## Business problem
+
+Grammar learners need structured practice and a way to track their progress across lessons and quizzes.
+
+## Project objectives
+
+Build an Android application with lesson content, quizzes, authentication and progress tracking.
+
+## My role
+
+I designed and developed the app and backend, and deployed the backend to AWS.
+
+## Technical challenges
+
+The application needs to keep the mobile experience and the learner’s stored progress consistent.
+
+## Solution architecture
+
+The Flutter app calls a NestJS API backed by PostgreSQL.
+
+## Technology selection
+
+Flutter supports the Android client. NestJS and TypeScript implement the API, and PostgreSQL stores application data.
+
+## Implementation approach
+
+I implemented the lessons, quizzes, account access and progress tracking as part of the full-stack application.
+
+## Security considerations
+
+Progress records should be accessible only to the corresponding account.
+
+## Engineering trade-offs
+
+A backend stores progress across sessions while adding network and availability considerations to the mobile experience.
+
+## Testing and deployment
+
+The résumé confirms deployment to AWS. Core verification scenarios include sign-in and recording quiz progress.
+
+## Verified outcomes
+
+The project delivered the Android learning application and a deployed NestJS backend.
+
+## Lessons learned
+
+Keeping progress updates explicit makes it easier to reason about retry behaviour in a mobile application.

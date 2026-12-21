@@ -1,0 +1,11 @@
+design/
+resources/
+.audit/
+.npm-cache/
+.next/
+playwright-report/
+test-results/
+MASTER_PROMPT.md
+package-lock.json
+next-env.d.ts
+public/

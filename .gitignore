@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+.audit/
+.npm-cache/
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+resources/
+/src/content/blog/drafts/

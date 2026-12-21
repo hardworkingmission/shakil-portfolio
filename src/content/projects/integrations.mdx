@@ -1,0 +1,47 @@
+## Business problem
+
+Business systems produce records in different formats, while teams need a way to configure and monitor synchronization.
+
+## Project objectives
+
+Bring multiple external systems into one integration platform with administrative controls.
+
+## My role
+
+I developed backend services and REST APIs and built React interfaces for user and administrator workflows.
+
+## Technical challenges
+
+Data mapping, external API failures and monitoring matter when several providers participate in one workflow.
+
+## Solution architecture
+
+The conceptual flow connects external systems to integration services, which expose workflow information to a dashboard.
+
+## Technology selection
+
+React provides workflow interfaces. Keycloak supports identity management. Grafana and Prometheus support monitoring.
+
+## Implementation approach
+
+I built service and UI features for creating, monitoring and managing integration workflows.
+
+## Security considerations
+
+Keep provider credentials restricted to their connector and record only the data needed to diagnose a synchronization issue.
+
+## Engineering trade-offs
+
+Shared integration patterns improve consistency, while individual providers still require provider-specific handling.
+
+## Testing and deployment
+
+Useful test scenarios include incomplete records, rejected requests and temporary provider outages.
+
+## Verified outcomes
+
+The résumé confirms integration with six external business systems, along with implementation of identity and monitoring.
+
+## Lessons learned
+
+Make it possible to identify the failing system and operation from each workflow’s status.

@@ -1,0 +1,47 @@
+## Business problem
+
+Creating a usable written draft from a video transcript requires selecting key points and organising them into readable sections.
+
+## Project objectives
+
+Accept a YouTube URL and produce a blog draft, proposed title and summary.
+
+## My role
+
+I implemented the Python REST API and integrated LLM APIs for generating drafts, titles and summaries.
+
+## Technical challenges
+
+Transcript availability and quality vary across videos, and generative output needs editorial review.
+
+## Solution architecture
+
+The conceptual flow retrieves the transcript, supplies it to the generation step and returns a draft.
+
+## Technology selection
+
+Python implements the REST API, and LLM APIs generate and summarise content from transcripts.
+
+## Implementation approach
+
+I implemented YouTube transcript retrieval and generation of the associated written outputs.
+
+## Security considerations
+
+Treat transcript text as untrusted input and keep API credentials on the server.
+
+## Engineering trade-offs
+
+Automatically generated drafts reduce manual transcription work and still require checks for factual fidelity.
+
+## Testing and deployment
+
+Useful tests cover missing transcripts, provider failures and drafts that diverge from the source.
+
+## Verified outcomes
+
+The résumé confirms the API supports transcript retrieval, post generation, titles and summaries.
+
+## Lessons learned
+
+Keep source retrieval and generation separate so each stage can report its own failure.

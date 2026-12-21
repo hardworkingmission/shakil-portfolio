@@ -1,0 +1,47 @@
+## Business problem
+
+An integration platform moving beyond a monolith must preserve existing workflows while service responsibilities change.
+
+## Project objectives
+
+Support distributed processing and asynchronous communication across service boundaries.
+
+## My role
+
+I contributed to the migration and established asynchronous inter-service messaging using RabbitMQ.
+
+## Technical challenges
+
+Service splits introduce message delivery, partial failure and operational visibility concerns.
+
+## Solution architecture
+
+The representative diagram shows an application service handing asynchronous work to a worker through a broker.
+
+## Technology selection
+
+RabbitMQ supports asynchronous communication. REST APIs remain appropriate for interactions that need a direct response.
+
+## Implementation approach
+
+My contribution covered distributed service migration and inter-service messaging.
+
+## Security considerations
+
+Design guidance includes limiting broker access by service identity and keeping sensitive data out of message payloads where possible.
+
+## Engineering trade-offs
+
+Asynchronous work reduces direct coupling and introduces eventual completion, retry and monitoring requirements.
+
+## Testing and deployment
+
+Validate failure handling, repeated delivery and compatibility across independently deployed services.
+
+## Verified outcomes
+
+The résumé confirms participation in the migration and establishment of asynchronous inter-service communication.
+
+## Lessons learned
+
+Treat a message contract as a service interface with explicit ownership and failure behaviour.
